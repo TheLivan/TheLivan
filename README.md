@@ -21,7 +21,7 @@ Minecraft modder with 4 years of commercial experience. I write about Java, code
 
 ### 🎮 Projects
 
-- **Eternal Darkness** — an immersive action RPG built on Minecraft. You wash up on the Lonely Isles as a mercenary: take contracts, join a private army, rob graves or cut throats. The archipelago doesn't care how you make your living.
+- **Grimover** — a roleplay survival server built on Minecraft 1.7.10.
 
 ### 🛠 Stack
 
@@ -40,4 +40,4 @@ Minecraft modder with 4 years of commercial experience. I write about Java, code
 
 ### 🔗 Links
 
-[Website](https://thelivan.github.io/) · [Commercial mods](https://github.com/TheLivan/THELIVAN-COMMERCIAL) · [Work examples](https://github.com/TheLivan/THELIVAN-COMMERCIAL#%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D1%80%D0%B0%D0%B1%D0%BE%D1%82)
+[Website](https://thelivan.github.io/)
