@@ -1,7 +1,15 @@
 ## Hi, I'm Cyril 👋
 
-Middle+ Java Developer and Project Lead of the Java and JavaScript/TypeScript analyzers at [PVS-Studio](https://pvs-studio.com/).
-Minecraft modder with 4 years of commercial experience. I write about Java, code quality and modding.
+I'm a Senior Applied Research Engineer at [PVS-Studio](https://pvs-studio.com/), specializing in static code analysis for Java, JavaScript, and TypeScript.
+
+I have four years of commercial Minecraft modding experience. My interests include static analysis, programming languages, and game development.
+
+### 🌱 Open Source Contributions
+
+- [DBeaver](https://github.com/dbeaver/dbeaver) — universal database management tool.
+- [jMonkeyEngine SDK](https://github.com/jMonkeyEngine/sdk) — development environment for Java games.
+- [Create](https://github.com/Creators-of-Create/Create) — Minecraft mod focused on automation and engineering.
+- [CustomNPC-Plus](https://github.com/KAMKEEL/CustomNPC-Plus) — Minecraft NPC and scripting framework.
 
 ### 📝 Articles
 
@@ -12,31 +20,6 @@ Minecraft modder with 4 years of commercial experience. I write about Java, code
 - [Bitwise operators in Java: unpacking ambiguities](https://pvs-studio.com/en/blog/posts/java/1135/)
 - [Code of game engine written in Java: what does it hide?](https://pvs-studio.com/en/blog/posts/java/1113/)
 - [Operation K. Looking for bugs in the IntelliJ IDEA code](https://pvs-studio.com/en/blog/posts/java/1089/)
-
-### 🧱 What I do
-
-- **Static analysis**: developing the Java and JavaScript/TypeScript analyzers at PVS-Studio as Project Lead
-- **Minecraft modding**: Forge 1.7.10 / 1.12.2 / 1.16.5, commercial mods on request
-- **DevOps**: CI/CD with Jenkins and Docker
-
-### 🎮 Projects
-
-- **Grimover** — a roleplay survival server built on Minecraft 1.7.10.
-
-### 🛠 Stack
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![IntelliJ Platform SDK](https://img.shields.io/badge/IntelliJ_Platform_SDK-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Forge](https://img.shields.io/badge/Forge-1E2D3B?style=for-the-badge)
-![Mixin](https://img.shields.io/badge/Mixin-5C3D99?style=for-the-badge)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 🔗 Links
 
